@@ -4,21 +4,22 @@ Hello! I'm a passionate Business Analytics and Information Systems student at Th
 
 Feel free to explore my repositories—they're a mix of academic exercises, personal coding challenges, and tools I've built to streamline my work. From data analysis scripts to web development experiments, each project is a step in my learning journey.
 
-Table of Contents
-About Me
+## Table of Contents
 
-Featured Projects
+### About Me
 
-My Skills
+### Featured Projects
 
-Get in Touch
+### My Skills
+
+### Get in Touch
 
 About Me
 My academic focus is on leveraging data to solve complex problems and build efficient systems. I'm fascinated by the intersection of technology and business strategy. In my free time, you'll often find me working on side projects that challenge me to learn new technologies and apply what I've learned in the classroom.
 
 Current studies: Business Analytics & Information Systems
 
-University: The University of Iowa
+University: **The University of Iowa**
 
 Areas of interest: Data visualization, machine learning, cloud computing, and web development.
 
@@ -27,13 +28,11 @@ This is not a comprehensive list, but it highlights some of the technologies and
 
 Programming Languages: Python, R, SQL, JavaScript
 
-Data Tools: Pandas, NumPy, Scikit-learn, Power BI, Tableau
+Data Tools: Power BI, Tableau
 
-Web Technologies: HTML, CSS, Flask, Django
-
-Databases: PostgreSQL, MySQL, SQLite
+Web Technologies: HTML, CSS,
 
 Other: Git, GitHub, Microsoft Azure
 
 Get in Touch
-You can connect with me on LinkedIn or reach out via email. I'm always open to discussing new ideas, collaborations, or opportunities.
+You can connect with me on [LinkedIn](https://www.linkedin.com/in/henry-tasker/) or reach out via email. I'm always open to discussing new ideas, collaborations, or opportunities.
